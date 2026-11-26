@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Automorph</string>
+    <string name="nav_visualizer">Visualizer</string>
+    <string name="nav_token_lab">Token Lab</string>
+    <string name="nav_group_lab">Group Lab</string>
+    <string name="nav_glossary">Glossary</string>
+    <string name="search_glossary_hint">Search terms, symbols, theorems…</string>
+    <string name="action_animate">Animate</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_visualize_example">Explore in Visualizer</string>
+    <string name="action_open_token_lab">Open in Token Lab</string>
+    <string name="action_clear_graph">Clear</string>
+    <string name="action_add_vertex_hint">Tap canvas to add vertex • Tap two vertices to toggle edge • Drag to move</string>
+</resources>

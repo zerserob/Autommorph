@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer symmetry ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z"
+        android:strokeWidth="2.4"
+        android:strokeColor="#6693C5FD" />
+
+    <!-- Bold C4 diamond edges -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,30 L78,54 L54,78 L30,54 Z"
+        android:strokeWidth="4.2"
+        android:strokeColor="#FFF8FAFC"
+        android:strokeLineJoin="round" />
+
+    <!-- Internal symmetry axis / diagonal chord -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,54 L78,54"
+        android:strokeWidth="2.4"
+        android:strokeColor="#9960A5FA"
+        android:strokeLineCap="round" />
+
+    <!-- Center automorphism pivot node -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M54,49.5 A4.5,4.5 0 1,1 53.99,49.5 Z" />
+
+    <!-- Left & Right vertices (cool ice-white) -->
+    <path
+        android:fillColor="#FFF8FAFC"
+        android:pathData="M30,47.5 A6.5,6.5 0 1,1 29.99,47.5 Z" />
+    <path
+        android:fillColor="#FFF8FAFC"
+        android:pathData="M78,47.5 A6.5,6.5 0 1,1 77.99,47.5 Z" />
+
+    <!-- Top & Bottom token vertices (warm amber-coral) -->
+    <path
+        android:fillColor="#FFFB923C"
+        android:pathData="M54,22.5 A7.5,7.5 0 1,1 53.99,22.5 Z" />
+    <path
+        android:fillColor="#FFFB923C"
+        android:pathData="M54,70.5 A7.5,7.5 0 1,1 53.99,70.5 Z" />
+
+    <!-- Inner cores on token vertices -->
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M54,27 A3,3 0 1,1 53.99,27 Z" />
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M54,75 A3,3 0 1,1 53.99,75 Z" />
+</vector>

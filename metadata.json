@@ -1,0 +1,6 @@
+{
+  "name": "Automorph",
+  "description": "Interactive Graph Theory glossary, automorphism group lab, and token graph visualizer",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
